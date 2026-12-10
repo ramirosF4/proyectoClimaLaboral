@@ -1,12 +1,11 @@
 {
-  "name": "plantilla_web",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "name": "proyecto-clima-laboral",
+  "homepage": "https://ramirosF4.github.io/proyectoClimaLaboral",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "webpack serve --mode development",
-    "build": "webpack --mode production"
+    "build": "webpack --mode production",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "keywords": [],
   "author": "",

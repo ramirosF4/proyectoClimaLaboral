@@ -7,6 +7,18 @@ import '@fortawesome/fontawesome-free/css/all.min.css';
 
 // CSS propio
 import './css/main.css';
+import fotoTbxImg from './img/foto-tbx.webp';
+import grupoTbxImg from './img/grupo-tbx.jpeg';
+
+const imgPortada = document.getElementById('fotoPortadaTbx');
+if (imgPortada) {
+  imgPortada.src = fotoTbxImg;
+}
+
+const imgGrupo = document.getElementById('imgGrupoTbx');
+if (imgGrupo) {
+  imgGrupo.src = grupoTbxImg;
+}
 
 // Chart.js y datos
 import Chart from 'chart.js/auto';

@@ -129,21 +129,36 @@
       <main class="col-lg-9 col-xl-10 p-4">
 
         <!-- VISTA 1: QUIÉNES SOMOS -->
+<!-- VISTA 1: QUIÉNES SOMOS -->
         <section id="vista-quienes-somos" class="vista-panel">
-          <div class="card border-0 shadow-sm" style="border-top: 4px solid #1B56B3 !important;">
+          <div class="card border-0 shadow-sm overflow-hidden" style="border-top: 4px solid #1B56B3 !important;">
+            
+            <!-- Imagen Principal Superior -->
+            <div class="position-relative">
+              <img id="fotoPortadaTbx" 
+                   alt="Instalaciones y Equipo Turbo-mex TBX" 
+                   class="w-100" 
+                   style="max-height: 360px; object-fit: cover; object-position: center;">
+              <span class="badge bg-white text-dark border shadow-sm position-absolute top-0 end-0 m-3 px-3 py-2">
+                <i class="fas fa-calendar-alt me-1" style="color: #EA6A1A;"></i> Diciembre 2026
+              </span>
+            </div>
+
+            <!-- Información Debajo de la Imagen -->
             <div class="card-body p-4">
-              <div class="d-flex align-items-center justify-content-between mb-3">
-                <h4 class="fw-bold mb-0" style="color: #1B56B3;">
+              <div class="mb-3">
+                <h4 class="fw-bold mb-1" style="color: #1B56B3;">
                   <i class="fas fa-industry me-2" style="color: #EA6A1A;"></i>Quiénes Somos
                 </h4>
-                <span class="badge bg-light text-dark border">Diciembre 2026</span>
+                <h6 class="fw-semibold text-secondary mb-0">
+                  TURBO-MEX REFACCIONES, MANTENIMIENTO Y SEGURIDAD INDUSTRIAL, S.A. DE C.V.
+                </h6>
               </div>
-              <h6 class="fw-semibold text-secondary mb-3">
-                TURBO-MEX REFACCIONES, MANTENIMIENTO Y SEGURIDAD INDUSTRIAL, S.A. DE C.V.
-              </h6>
+
               <p class="text-muted mb-4">
                 Somos una empresa dedicada al suministro de refacciones, servicios de mantenimiento y soluciones en seguridad industrial. Este tablero interactivo presenta los resultados reales del <strong>Diagnóstico de Clima Laboral</strong> realizado a nuestra plantilla operativa y administrativa, evaluando 6 dimensiones organizacionales con ponderación equitativa (16.67% cada una).
               </p>
+
               <div class="row g-3 text-center">
                 <div class="col-md-4">
                   <div class="p-3 rounded bg-light border">
@@ -168,9 +183,9 @@
                 </div>
               </div>
             </div>
+
           </div>
         </section>
-
         <!-- VISTA 2: PARTICIPACIÓN DE COLABORADORES -->
         <section id="vista-participacion" class="vista-panel d-none">
           <div class="card border-0 shadow-sm" style="border-top: 4px solid #EA6A1A !important;">
@@ -280,6 +295,7 @@
         </section>
 
         <!-- VISTA 4: RECOMENDACIONES POR ÁREA -->
+<!-- VISTA 4: RECOMENDACIONES POR ÁREA -->
         <section id="vista-recomendaciones" class="vista-panel d-none">
           <div class="card border-0 shadow-sm mb-4" style="border-top: 4px solid #EA6A1A !important;">
             <div class="card-body p-4">
@@ -328,6 +344,19 @@
 
               <!-- Contenedor Dinámico del Área Seleccionada -->
               <div id="detalleAreaRecomendacion"></div>
+
+              <!-- Imagen Inferior del Grupo Empresarial TBX -->
+              <div class="mt-4 pt-4 border-top text-center">
+                <small class="text-uppercase text-muted fw-semibold d-block mb-3" style="letter-spacing: 1px;">
+                  Grupo Empresarial y Alianzas Estratégicas
+                </small>
+                <div class="p-3 bg-white rounded border d-inline-block shadow-sm">
+                  <img id="imgGrupoTbx" 
+                       alt="Grupo Empresarial IPES, Turbo-mex, Caprofi y CIFSA" 
+                       class="img-fluid" 
+                       style="max-height: 220px; width: auto;">
+                </div>
+              </div>
 
             </div>
           </div>
