@@ -7,9 +7,16 @@ import '@fortawesome/fontawesome-free/css/all.min.css';
 
 // CSS propio
 import './css/main.css';
+
+// Imágenes de la carpeta src/img/
 import fotoTbxImg from './img/foto-tbx.webp';
 import grupoTbxImg from './img/grupo-tbx.jpeg';
 
+// Chart.js y datos
+import Chart from 'chart.js/auto';
+import datosClima from './data/climaLaboral.json';
+
+// Asignar imágenes en el DOM
 const imgPortada = document.getElementById('fotoPortadaTbx');
 if (imgPortada) {
   imgPortada.src = fotoTbxImg;
@@ -19,10 +26,6 @@ const imgGrupo = document.getElementById('imgGrupoTbx');
 if (imgGrupo) {
   imgGrupo.src = grupoTbxImg;
 }
-
-// Chart.js y datos
-import Chart from 'chart.js/auto';
-import datosClima from './data/climaLaboral.json';
 
 // Colores TBX
 const AZUL_TBX = '#1B56B3';
@@ -93,7 +96,6 @@ function mostrarDetalleDimension(claveDim) {
 
   document.getElementById('dimTitulo').textContent = info.nombre;
   document.getElementById('dimAporte').textContent = `Aporte Global: ${info.aporte}`;
-  document.getElementById('dimResumen').textContent = info.resumen;
   document.getElementById('dimInterpretacion').textContent = info.interpretacion;
 
   const badge = document.getElementById('dimBadgePuntaje');

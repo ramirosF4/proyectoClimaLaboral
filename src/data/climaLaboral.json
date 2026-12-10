@@ -15,7 +15,6 @@
         { "pregunta": "2. Reconocimiento del esfuerzo", "promedio": "2.85", "pts": "46.25", "nivel": "Regular" },
         { "pregunta": "3. Estímulos laborales", "promedio": "3.12", "pts": "53.12", "nivel": "Regular" }
       ],
-      "resumen": "Dimensión con menor puntaje de Turbo-mex (51.88 pts). Solo 13 de 40 encuestados (32.5%) tienen percepción favorable, frente a 14 (35.0%) neutral y 13 (32.5%) desfavorable.",
       "interpretacion": "Aunque el personal mantiene interés por sus actividades (56.25 pts), percibe falta de valoración explícita a su esfuerzo diario y ausencia de esquemas claros de incentivos o desarrollo profesional."
     },
     "comunicacion": {
@@ -29,7 +28,6 @@
         { "pregunta": "2. Apertura y escucha", "promedio": "3.00", "pts": "50.00", "nivel": "Regular" },
         { "pregunta": "3. Comunicación entre áreas", "promedio": "3.27", "pts": "56.88", "nivel": "Regular" }
       ],
-      "resumen": "Obtuvo 53.33 puntos con la mayor dispersión de opiniones (σ = 1.01). 16 colaboradores (40.0%) tienen percepción favorable, 9 (22.5%) neutral y 15 (37.5%) desfavorable.",
       "interpretacion": "Existen fallas en la bajada clara y oportuna de instrucciones y falta de respuesta formal ante dudas o sugerencias, lo que genera retrabajos y dificulta la adaptación del personal de nuevo ingreso."
     },
     "trabajo_equipo": {
@@ -43,8 +41,7 @@
         { "pregunta": "2. Coordinación interna", "promedio": "3.40", "pts": "60.00", "nivel": "Bueno" },
         { "pregunta": "3. Apoyo entre áreas (Adm–Ing)", "promedio": "3.12", "pts": "53.12", "nivel": "Regular" }
       ],
-      "resumen": "Registró 54.58 puntos: 16 colaboradores (40.0%) muestran percepción favorable, 15 (37.5%) neutral y 9 (22.5%) desfavorable.",
-      "interpretacion": "Los equipos operan bien hacia adentro de su propia área (60.00 pts), pero existen barreras de coordinación cuando los procesos requieren colaboración cruzada entre Administración e Ingeniería (53.12 pts)."
+      "interpretacion": "Los equipos operan bien hacia adentro de su propia área, pero existen barreras de coordinación cuando los procesos requieren colaboración cruzada entre Administración e Ingeniería."
     },
     "satisfaccion": {
       "nombre": "5. Satisfacción laboral",
@@ -57,7 +54,6 @@
         { "pregunta": "2. Conformidad con responsabilidades", "promedio": "3.23", "pts": "55.62", "nivel": "Regular" },
         { "pregunta": "3. Satisfacción general", "promedio": "3.15", "pts": "53.75", "nivel": "Regular" }
       ],
-      "resumen": "Obtuvo 53.12 puntos: 16 personas (40.0%) en rango favorable, 12 (30.0%) en zona neutral y 12 (30.0%) en rango desfavorable.",
       "interpretacion": "La satisfacción cotidiana está condicionada por la disponibilidad de herramientas y recursos operativos, la distribución equitativa de cargas de trabajo y el cumplimiento efectivo de mejoras tras la encuesta."
     },
     "liderazgo": {
@@ -71,7 +67,6 @@
         { "pregunta": "2. Apoyo del jefe inmediato", "promedio": "3.33", "pts": "58.13", "nivel": "Regular" },
         { "pregunta": "3. Trato y reconocimiento", "promedio": "3.58", "pts": "64.38", "nivel": "Bueno" }
       ],
-      "resumen": "Alcanzó 60.21 puntos (Bueno), aportando 10.03 puntos al índice global. 22 personas (55.0%) evalúan favorablemente el liderazgo, 11 (27.5%) neutral y 7 (17.5%) desfavorable.",
       "interpretacion": "Los jefes inmediatos mantienen un trato respetuoso y cordial, pero existe oportunidad de fortalecer el acompañamiento técnico sistemático, las sesiones individuales de seguimiento y la imparcialidad en las decisiones."
     },
     "relaciones": {
@@ -85,7 +80,6 @@
         { "pregunta": "2. Confianza entre compañeros", "promedio": "3.58", "pts": "64.38", "nivel": "Bueno" },
         { "pregunta": "3. Convivencia cordial", "promedio": "3.48", "pts": "61.88", "nivel": "Bueno" }
       ],
-      "resumen": "Es la principal fortaleza de Turbo-mex con 61.04 puntos (Bueno) y la menor dispersión (σ = 0.71). 20 personas (50.0%) tienen percepción favorable, 14 (35.0%) neutral y apenas 6 (15.0%) desfavorable.",
       "interpretacion": "La confianza y cordialidad entre compañeros constituyen el mayor activo cultural de la empresa y son la base idónea para impulsar dinámicas de integración entre áreas y fortalecer el resto de las dimensiones."
     }
   },
