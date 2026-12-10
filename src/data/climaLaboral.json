@@ -1,0 +1,217 @@
+{
+  "totalEvaluados": 40,
+  "global": {
+    "valores": [20, 12, 8]
+  },
+  "dimensiones": {
+    "motivacion": {
+      "nombre": "4. Motivación",
+      "puntaje": "51.88 / 100",
+      "clasificacion": "Regular",
+      "aporte": "8.65 pts",
+      "valores": [13, 14, 13],
+      "reactivos": [
+        { "pregunta": "1. Interés por el trabajo", "promedio": "3.25", "pts": "56.25", "nivel": "Regular" },
+        { "pregunta": "2. Reconocimiento del esfuerzo", "promedio": "2.85", "pts": "46.25", "nivel": "Regular" },
+        { "pregunta": "3. Estímulos laborales", "promedio": "3.12", "pts": "53.12", "nivel": "Regular" }
+      ],
+      "resumen": "Dimensión con menor puntaje de Turbo-mex (51.88 pts). Solo 13 de 40 encuestados (32.5%) tienen percepción favorable, frente a 14 (35.0%) neutral y 13 (32.5%) desfavorable.",
+      "interpretacion": "Aunque el personal mantiene interés por sus actividades (56.25 pts), percibe falta de valoración explícita a su esfuerzo diario y ausencia de esquemas claros de incentivos o desarrollo profesional."
+    },
+    "comunicacion": {
+      "nombre": "1. Comunicación",
+      "puntaje": "53.33 / 100",
+      "clasificacion": "Regular",
+      "aporte": "8.89 pts",
+      "valores": [16, 9, 15],
+      "reactivos": [
+        { "pregunta": "1. Claridad y oportunidad", "promedio": "3.12", "pts": "53.12", "nivel": "Regular" },
+        { "pregunta": "2. Apertura y escucha", "promedio": "3.00", "pts": "50.00", "nivel": "Regular" },
+        { "pregunta": "3. Comunicación entre áreas", "promedio": "3.27", "pts": "56.88", "nivel": "Regular" }
+      ],
+      "resumen": "Obtuvo 53.33 puntos con la mayor dispersión de opiniones (σ = 1.01). 16 colaboradores (40.0%) tienen percepción favorable, 9 (22.5%) neutral y 15 (37.5%) desfavorable.",
+      "interpretacion": "Existen fallas en la bajada clara y oportuna de instrucciones y falta de respuesta formal ante dudas o sugerencias, lo que genera retrabajos y dificulta la adaptación del personal de nuevo ingreso."
+    },
+    "trabajo_equipo": {
+      "nombre": "3. Trabajo en equipo",
+      "puntaje": "54.58 / 100",
+      "clasificacion": "Regular",
+      "aporte": "9.10 pts",
+      "valores": [16, 15, 9],
+      "reactivos": [
+        { "pregunta": "1. Colaboración entre compañeros", "promedio": "3.02", "pts": "50.62", "nivel": "Regular" },
+        { "pregunta": "2. Coordinación interna", "promedio": "3.40", "pts": "60.00", "nivel": "Bueno" },
+        { "pregunta": "3. Apoyo entre áreas (Adm–Ing)", "promedio": "3.12", "pts": "53.12", "nivel": "Regular" }
+      ],
+      "resumen": "Registró 54.58 puntos: 16 colaboradores (40.0%) muestran percepción favorable, 15 (37.5%) neutral y 9 (22.5%) desfavorable.",
+      "interpretacion": "Los equipos operan bien hacia adentro de su propia área (60.00 pts), pero existen barreras de coordinación cuando los procesos requieren colaboración cruzada entre Administración e Ingeniería (53.12 pts)."
+    },
+    "satisfaccion": {
+      "nombre": "5. Satisfacción laboral",
+      "puntaje": "53.12 / 100",
+      "clasificacion": "Regular",
+      "aporte": "8.85 pts",
+      "valores": [16, 12, 12],
+      "reactivos": [
+        { "pregunta": "1. Condiciones y recursos", "promedio": "3.00", "pts": "50.00", "nivel": "Regular" },
+        { "pregunta": "2. Conformidad con responsabilidades", "promedio": "3.23", "pts": "55.62", "nivel": "Regular" },
+        { "pregunta": "3. Satisfacción general", "promedio": "3.15", "pts": "53.75", "nivel": "Regular" }
+      ],
+      "resumen": "Obtuvo 53.12 puntos: 16 personas (40.0%) en rango favorable, 12 (30.0%) en zona neutral y 12 (30.0%) en rango desfavorable.",
+      "interpretacion": "La satisfacción cotidiana está condicionada por la disponibilidad de herramientas y recursos operativos, la distribución equitativa de cargas de trabajo y el cumplimiento efectivo de mejoras tras la encuesta."
+    },
+    "liderazgo": {
+      "nombre": "2. Liderazgo",
+      "puntaje": "60.21 / 100",
+      "clasificacion": "Bueno",
+      "aporte": "10.03 pts",
+      "valores": [22, 11, 7],
+      "reactivos": [
+        { "pregunta": "1. Orientación laboral", "promedio": "3.33", "pts": "58.13", "nivel": "Regular" },
+        { "pregunta": "2. Apoyo del jefe inmediato", "promedio": "3.33", "pts": "58.13", "nivel": "Regular" },
+        { "pregunta": "3. Trato y reconocimiento", "promedio": "3.58", "pts": "64.38", "nivel": "Bueno" }
+      ],
+      "resumen": "Alcanzó 60.21 puntos (Bueno), aportando 10.03 puntos al índice global. 22 personas (55.0%) evalúan favorablemente el liderazgo, 11 (27.5%) neutral y 7 (17.5%) desfavorable.",
+      "interpretacion": "Los jefes inmediatos mantienen un trato respetuoso y cordial, pero existe oportunidad de fortalecer el acompañamiento técnico sistemático, las sesiones individuales de seguimiento y la imparcialidad en las decisiones."
+    },
+    "relaciones": {
+      "nombre": "6. Relaciones interpersonales",
+      "puntaje": "61.04 / 100",
+      "clasificacion": "Bueno",
+      "aporte": "10.17 pts",
+      "valores": [20, 14, 6],
+      "reactivos": [
+        { "pregunta": "1. Respeto laboral", "promedio": "3.27", "pts": "56.88", "nivel": "Regular" },
+        { "pregunta": "2. Confianza entre compañeros", "promedio": "3.58", "pts": "64.38", "nivel": "Bueno" },
+        { "pregunta": "3. Convivencia cordial", "promedio": "3.48", "pts": "61.88", "nivel": "Bueno" }
+      ],
+      "resumen": "Es la principal fortaleza de Turbo-mex con 61.04 puntos (Bueno) y la menor dispersión (σ = 0.71). 20 personas (50.0%) tienen percepción favorable, 14 (35.0%) neutral y apenas 6 (15.0%) desfavorable.",
+      "interpretacion": "La confianza y cordialidad entre compañeros constituyen el mayor activo cultural de la empresa y son la base idónea para impulsar dinámicas de integración entre áreas y fortalecer el resto de las dimensiones."
+    }
+  },
+  "areasRecomendacion": {
+    "direccion": {
+      "titulo": "2.1 Dirección General y Gerencias de Área",
+      "icono": "fa-landmark",
+      "foco": "Patrocinio ejecutivo, cierre de brecha entre áreas, cultura de reconocimiento y transparencia",
+      "acciones": [
+        {
+          "titulo": "Devolución oficial de resultados (Semana 1)",
+          "detalle": "Realizar una reunión general de 30 minutos con los 40 colaboradores para presentar los resultados reales de la encuesta y anunciar los compromisos concretos."
+        },
+        {
+          "titulo": "Programa mensual de reconocimiento al esfuerzo",
+          "detalle": "Instaurar un reconocimiento formal mensual (Muro de Reconocimiento, mención en junta general y diploma o bono simbólico/día libre) para atender el reactivo más bajo ('Reconocimiento del esfuerzo': 46.25 pts)."
+        },
+        {
+          "titulo": "Junta quincenal de alineación Administración – Ingeniería",
+          "detalle": "Establecer una sesión ejecutiva de 30 minutos cada 15 días entre responsables de Administración e Ingeniería para destrabar pedidos, compras y tiempos de entrega."
+        },
+        {
+          "titulo": "Política de puertas abiertas y comunicación oportuna",
+          "detalle": "Comunicar con anticipación los cambios operativos, metas mensuales y prioridades de la empresa, evitando instrucciones de último momento."
+        }
+      ]
+    },
+    "rh": {
+      "titulo": "2.2 Recursos Humanos / Capital Humano",
+      "icono": "fa-users-cog",
+      "foco": "Esquema de estímulos, inducción estructurada, canal de escucha activa y capacitación",
+      "acciones": [
+        {
+          "titulo": "Protocolo de Onboarding / Acompañamiento a nuevos ingresos",
+          "detalle": "Diseñar una guía de inducción de 30 días con asignación de un 'mentor o compañero guía' en el área, checklist de herramientas y revisión de avance a los 15 y 30 días."
+        },
+        {
+          "titulo": "Buzón de escucha activa con compromiso de respuesta (SLA 7 días)",
+          "detalle": "Implementar un canal físico y digital donde el personal exprese dudas o propuestas, garantizando respuesta formal en máximo 7 días hábiles ('Apertura y escucha': 50.00 pts)."
+        },
+        {
+          "titulo": "Plan anual de capacitación técnica y desarrollo",
+          "detalle": "Detectar necesidades de capacitación por puesto (seguridad industrial, mantenimiento, paquetería administrativa, habilidades blandas) y ofrecer plan de carrera."
+        },
+        {
+          "titulo": "Dinámicas trimestrales de integración organizacional",
+          "detalle": "Aprovechar la fortaleza en Relaciones interpersonales (61.04 pts) organizando convivencias mixtas entre Administración e Ingeniería fuera de la rutina operativa."
+        }
+      ]
+    },
+    "ingenieria": {
+      "titulo": "2.3 Área de Ingeniería, Mantenimiento y Operaciones",
+      "icono": "fa-cogs",
+      "foco": "Claridad en órdenes de trabajo, disponibilidad de recursos/herramientas y balance de cargas",
+      "acciones": [
+        {
+          "titulo": "Estandarización de instrucciones y órdenes de trabajo",
+          "detalle": "Antes de iniciar servicios o proyectos, entregar especificaciones claras por escrito (alcance, tiempos, responsable y materiales), reduciendo retrabajos ('Claridad': 53.12 pts)."
+        },
+        {
+          "titulo": "Auditoría trimestral de herramientas, EPP y recursos operativos",
+          "detalle": "Realizar levantamiento directo con técnicos e ingenieros sobre equipo faltante o desgastado para surtir oportunamente insumos ('Condiciones y recursos': 50.00 pts)."
+        },
+        {
+          "titulo": "Balanceo semanal de cargas de trabajo y guardias",
+          "detalle": "Revisar cada lunes la distribución de proyectos y servicios entre el equipo técnico para evitar saturación en unos pocos colaboradores."
+        },
+        {
+          "titulo": "Briefing operativo diario de 10 minutos",
+          "detalle": "Implementar una reunión breve al inicio de jornada para alinear prioridades del día, resolver dudas técnicas inmediatas y asegurar respaldo del supervisor."
+        }
+      ]
+    },
+    "administracion": {
+      "titulo": "2.4 Área de Administración, Compras y Soporte",
+      "icono": "fa-file-invoice-dollar",
+      "foco": "Agilización de trámites internos, claridad en procesos y servicio interno a Ingeniería",
+      "acciones": [
+        {
+          "titulo": "Acuerdos de Nivel de Servicio (SLA) internos con Ingeniería",
+          "detalle": "Definir tiempos claros de respuesta para requisiciones de compra, viáticos, facturación y entrega de refacciones, publicando el estatus en un tablero compartido."
+        },
+        {
+          "titulo": "Manual simplificado de procesos administrativos",
+          "detalle": "Documentar en fichas de 1 página los pasos para solicitar materiales, comprobar gastos o tramitar permisos, evitando devoluciones por falta de información."
+        },
+        {
+          "titulo": "Revisión de cargas administrativas en cierres de mes",
+          "detalle": "Redistribuir tareas repetitivas y automatizar formatos en Excel durante periodos de cierre contable o facturación para reducir picos de estrés."
+        },
+        {
+          "titulo": "Retroalimentación periódica 1 a 1 con el jefe inmediato",
+          "detalle": "Realizar sesiones individuales mensuales de 15 minutos con cada colaborador administrativo para revisar prioridades y asegurar trato imparcial."
+        }
+      ]
+    }
+  },
+  "hojaRuta": [
+    {
+      "fase": "Fase 1: Días 1 a 30 (Acciones Rápidas)",
+      "objetivo": "Generar confianza inmediata y abrir canales de comunicación y escucha.",
+      "entregables": [
+        "Presentación oficial de resultados a los 40 colaboradores (Semana 1).",
+        "Lanzamiento del Programa Mensual de Reconocimiento.",
+        "Apertura del buzón/canal de escucha con respuesta en ≤ 7 días.",
+        "Inicio de juntas quincenales Administración – Ingeniería."
+      ]
+    },
+    {
+      "fase": "Fase 2: Días 31 a 60 (Orden Operativo)",
+      "objetivo": "Resolver cuellos de botella de recursos, procesos y cargas laborales.",
+      "entregables": [
+        "Surtido de herramientas, equipo y EPP prioritarios.",
+        "Publicación de acuerdos de tiempo (SLA) entre Administración e Ingeniería.",
+        "Implementación del protocolo de inducción (Onboarding) a nuevos ingresos.",
+        "Primera ronda de sesiones individuales 1 a 1."
+      ]
+    },
+    {
+      "fase": "Fase 3: Días 61 a 90 (Consolidación)",
+      "objetivo": "Medir impacto y consolidar la cultura de desarrollo e integración.",
+      "entregables": [
+        "Ejecución de dinámica de integración interdepartamental.",
+        "Arranque de capacitaciones técnicas por área.",
+        "Encuesta pulso breve (6 preguntas) para verificar avance hacia ≥ 65.00 pts."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+:root {
+  --tbx-azul: #1B56B3;
+  --tbx-naranja: #EA6A1A;
+  --tbx-gris-fondo: #F4F6F9;
+}
+
+body {
+  background-color: var(--tbx-gris-fondo);
+}
+
+.btn-nav {
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-nav:hover:not(.active) {
+  background-color: #eef2f7;
+}

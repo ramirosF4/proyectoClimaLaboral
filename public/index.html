@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Clima Laboral — Turbo-mex (TBX)</title>
+</head>
+<body class="bg-light">
+
+  <!-- Barra Superior -->
+  <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top shadow-sm px-3" style="border-bottom: 3px solid #EA6A1A !important;">
+    <div class="container-fluid">
+      <div class="d-flex align-items-center gap-3">
+        <button class="btn btn-outline-secondary d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebarMenu">
+          <i class="fas fa-bars"></i>
+        </button>
+
+        <!-- Logotipo Vectorial TBX -->
+        <svg height="42" viewBox="0 0 215 90" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo TBX">
+          <path d="M55 10 C32 25, 18 42, 16 55 C35 52, 52 38, 55 10 Z" fill="#EA6A1A"/>
+          <path d="M56 32 C42 42, 34 54, 33 65 C46 62, 55 50, 56 32 Z" fill="#EA6A1A"/>
+          <path d="M14 58 C15 72, 23 80, 32 82 C32 71, 25 61, 14 58 Z" fill="#EA6A1A"/>
+          <path d="M46 66 C39 71, 34 78, 34 86 C42 84, 46 76, 46 66 Z" fill="#EA6A1A"/>
+          <text x="72" y="62" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="44" fill="#1B56B3" letter-spacing="3">TBX</text>
+        </svg>
+
+        <div class="border-start ps-3 d-none d-sm-block">
+          <h6 class="fw-bold mb-0" style="color: #1B56B3;">TURBO-MEX</h6>
+          <small class="text-muted">Diagnóstico de Clima Laboral</small>
+        </div>
+      </div>
+      <div class="text-end">
+        <span class="badge text-white px-3 py-2" style="background-color: #1B56B3;">
+          <i class="fas fa-users me-1"></i> 40 / 41 Evaluados (97.56%)
+        </span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container-fluid">
+    <div class="row">
+
+      <!-- SIDEBAR DE NAVEGACIÓN -->
+      <aside class="col-lg-3 col-xl-2 bg-white border-end min-vh-100 p-0 offcanvas-lg offcanvas-start" tabindex="-1" id="sidebarMenu">
+        <div class="offcanvas-header border-bottom">
+          <h6 class="offcanvas-title fw-bold" style="color: #1B56B3;">Menú Principal</h6>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#sidebarMenu"></button>
+        </div>
+
+        <div class="offcanvas-body d-flex flex-column p-3">
+          <small class="text-uppercase text-muted fw-bold mb-2 px-2" style="font-size: 0.75rem;">Navegación</small>
+          
+          <ul class="nav nav-pills flex-column gap-1 mb-auto" id="menuLateral">
+            <!-- 1. Quiénes Somos -->
+            <li class="nav-item">
+              <button type="button" class="nav-link active w-100 text-start d-flex align-items-center gap-2 btn-nav" style="background-color: #1B56B3;" data-target="vista-quienes-somos">
+                <i class="fas fa-building fa-fw"></i>
+                <span>Quiénes Somos</span>
+              </button>
+            </li>
+
+            <!-- 2. Participación de Colaboradores -->
+            <li class="nav-item">
+              <button type="button" class="nav-link text-dark w-100 text-start d-flex align-items-center gap-2 btn-nav" data-target="vista-participacion">
+                <i class="fas fa-user-check fa-fw"></i>
+                <span>Participación de Colaboradores</span>
+              </button>
+            </li>
+
+            <!-- 3. Resultados por Dimensión -->
+            <li class="nav-item mt-2">
+              <a class="nav-link text-dark d-flex align-items-center justify-content-between fw-semibold" 
+                 data-bs-toggle="collapse" 
+                 href="#submenuDimensiones" 
+                 role="button" 
+                 aria-expanded="true">
+                <span><i class="fas fa-chart-pie fa-fw me-2" style="color: #EA6A1A;"></i>Resultados por Dimensión</span>
+                <i class="fas fa-chevron-down small"></i>
+              </a>
+
+              <div class="collapse show ps-3 mt-1" id="submenuDimensiones">
+                <ul class="nav flex-column border-start ps-2 gap-1" style="border-color: #EA6A1A !important;">
+                  <li class="nav-item">
+                    <button type="button" class="nav-link py-1 px-2 text-dark small w-100 text-start btn-nav btn-dimension" data-target="vista-dimension" data-dim="motivacion">
+                      • Motivación
+                    </button>
+                  </li>
+                  <li class="nav-item">
+                    <button type="button" class="nav-link py-1 px-2 text-dark small w-100 text-start btn-nav btn-dimension" data-target="vista-dimension" data-dim="comunicacion">
+                      • Comunicación
+                    </button>
+                  </li>
+                  <li class="nav-item">
+                    <button type="button" class="nav-link py-1 px-2 text-dark small w-100 text-start btn-nav btn-dimension" data-target="vista-dimension" data-dim="trabajo_equipo">
+                      • Trabajo en equipo
+                    </button>
+                  </li>
+                  <li class="nav-item">
+                    <button type="button" class="nav-link py-1 px-2 text-dark small w-100 text-start btn-nav btn-dimension" data-target="vista-dimension" data-dim="satisfaccion">
+                      • Satisfacción laboral
+                    </button>
+                  </li>
+                  <li class="nav-item">
+                    <button type="button" class="nav-link py-1 px-2 text-dark small w-100 text-start btn-nav btn-dimension" data-target="vista-dimension" data-dim="liderazgo">
+                      • Liderazgo
+                    </button>
+                  </li>
+                  <li class="nav-item">
+                    <button type="button" class="nav-link py-1 px-2 text-dark small w-100 text-start btn-nav btn-dimension" data-target="vista-dimension" data-dim="relaciones">
+                      • Relaciones Interpersonales
+                    </button>
+                  </li>
+                </ul>
+              </div>
+            </li>
+
+            <!-- 4. Recomendaciones por Área -->
+            <li class="nav-item mt-2">
+              <button type="button" class="nav-link text-dark w-100 text-start d-flex align-items-center gap-2 btn-nav" data-target="vista-recomendaciones">
+                <i class="fas fa-clipboard-check fa-fw"></i>
+                <span>Recomendaciones por Área</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- ÁREA DE CONTENIDO DINÁMICO -->
+      <main class="col-lg-9 col-xl-10 p-4">
+
+        <!-- VISTA 1: QUIÉNES SOMOS -->
+        <section id="vista-quienes-somos" class="vista-panel">
+          <div class="card border-0 shadow-sm" style="border-top: 4px solid #1B56B3 !important;">
+            <div class="card-body p-4">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <h4 class="fw-bold mb-0" style="color: #1B56B3;">
+                  <i class="fas fa-industry me-2" style="color: #EA6A1A;"></i>Quiénes Somos
+                </h4>
+                <span class="badge bg-light text-dark border">Diciembre 2026</span>
+              </div>
+              <h6 class="fw-semibold text-secondary mb-3">
+                TURBO-MEX REFACCIONES, MANTENIMIENTO Y SEGURIDAD INDUSTRIAL, S.A. DE C.V.
+              </h6>
+              <p class="text-muted mb-4">
+                Somos una empresa dedicada al suministro de refacciones, servicios de mantenimiento y soluciones en seguridad industrial. Este tablero interactivo presenta los resultados reales del <strong>Diagnóstico de Clima Laboral</strong> realizado a nuestra plantilla operativa y administrativa, evaluando 6 dimensiones organizacionales con ponderación equitativa (16.67% cada una).
+              </p>
+              <div class="row g-3 text-center">
+                <div class="col-md-4">
+                  <div class="p-3 rounded bg-light border">
+                    <small class="text-muted d-block">Índice Global de Clima</small>
+                    <span class="fs-4 fw-bold" style="color: #EA6A1A;">55.69 / 100</span>
+                    <small class="d-block fw-semibold text-secondary">Nivel: Regular</small>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="p-3 rounded bg-light border">
+                    <small class="text-muted d-block">Promedio Escala Likert (1–5)</small>
+                    <span class="fs-4 fw-bold" style="color: #1B56B3;">3.23 / 5.00</span>
+                    <small class="d-block text-secondary">18 reactivos evaluados</small>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="p-3 rounded bg-light border">
+                    <small class="text-muted d-block">Confiabilidad Psicométrica</small>
+                    <span class="fs-4 fw-bold text-success">α = 0.9101</span>
+                    <small class="d-block text-secondary">Consistencia Excelente</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VISTA 2: PARTICIPACIÓN DE COLABORADORES -->
+        <section id="vista-participacion" class="vista-panel d-none">
+          <div class="card border-0 shadow-sm" style="border-top: 4px solid #EA6A1A !important;">
+            <div class="card-body p-4">
+              <h4 class="fw-bold mb-4" style="color: #1B56B3;">
+                <i class="fas fa-users me-2" style="color: #EA6A1A;"></i>Participación de Colaboradores
+              </h4>
+              <div class="row align-items-center g-4">
+                <div class="col-md-6">
+                  <div class="row g-3">
+                    <div class="col-6">
+                      <div class="p-3 border rounded text-center bg-light">
+                        <h3 class="fw-bold mb-0" style="color: #1B56B3;">40 / 41</h3>
+                        <small class="text-muted">Colaboradores Encuestados</small>
+                      </div>
+                    </div>
+                    <div class="col-6">
+                      <div class="p-3 border rounded text-center bg-light">
+                        <h3 class="fw-bold mb-0" style="color: #EA6A1A;">97.56%</h3>
+                        <small class="text-muted">Tasa de Participación</small>
+                      </div>
+                    </div>
+                    <div class="col-6">
+                      <div class="p-3 border rounded text-center bg-light">
+                        <h5 class="fw-bold mb-0 text-dark">95%</h5>
+                        <small class="text-muted">Confianza Estadística</small>
+                      </div>
+                    </div>
+                    <div class="col-6">
+                      <div class="p-3 border rounded text-center bg-light">
+                        <h5 class="fw-bold mb-0 text-dark">±2.45%</h5>
+                        <small class="text-muted">Margen de Error</small>
+                      </div>
+                    </div>
+                  </div>
+                  <p class="small text-muted mt-3 mb-0">
+                    De los 40 participantes, <strong>25 colaboradores</strong> aportaron sugerencias cualitativas abiertas para la mejora continua de la empresa.
+                  </p>
+                </div>
+
+                <div class="col-md-6 text-center">
+                  <h6 class="fw-bold text-secondary mb-3">Percepción Global (n = 40)</h6>
+                  <div style="max-width: 280px; margin: 0 auto;">
+                    <canvas id="graficaParticipacionGlobal"></canvas>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VISTA 3: DETALLE DE UNA DIMENSIÓN INDIVIDUAL -->
+        <section id="vista-dimension" class="vista-panel d-none">
+          <div class="card border-0 shadow-sm" style="border-top: 4px solid #1B56B3 !important;">
+            <div class="card-body p-4">
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 border-bottom pb-3 mb-4">
+                <div>
+                  <span class="text-uppercase small fw-bold text-muted">Resultados por Dimensión (Peso: 16.67%)</span>
+                  <h3 id="dimTitulo" class="fw-bold mb-0" style="color: #1B56B3;">Motivación</h3>
+                </div>
+                <div class="text-end">
+                  <span id="dimBadgePuntaje" class="badge fs-6 px-3 py-2 text-white" style="background-color: #EA6A1A;">
+                    51.88 / 100 — Regular
+                  </span>
+                  <small id="dimAporte" class="d-block text-muted mt-1">Aporte Global: 8.65 pts</small>
+                </div>
+              </div>
+
+              <div class="row g-4 align-items-center">
+                <div class="col-lg-5 text-center">
+                  <div class="p-3 bg-light rounded border">
+                    <h6 class="fw-bold text-secondary mb-3">Distribución de los 40 Colaboradores</h6>
+                    <div style="max-width: 270px; margin: 0 auto;">
+                      <canvas id="graficaPastelDimension"></canvas>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-7">
+                  <h6 class="fw-bold mb-2" style="color: #1B56B3;">Desglose por Reactivo (5.56% c/u)</h6>
+                  <div class="table-responsive mb-3">
+                    <table class="table table-sm table-bordered align-middle mb-0">
+                      <thead class="table-light">
+                        <tr>
+                          <th>Reactivo Evaluado</th>
+                          <th class="text-center">Prom. (1–5)</th>
+                          <th class="text-center">Puntaje (0–100)</th>
+                          <th class="text-center">Nivel</th>
+                        </tr>
+                      </thead>
+                      <tbody id="dimTablaReactivos"></tbody>
+                    </table>
+                  </div>
+
+                  <p id="dimResumen" class="small text-muted mb-3"></p>
+
+                  <div class="p-3 rounded" style="background-color: #FFF4ED; border-left: 4px solid #EA6A1A;">
+                    <strong class="d-block small mb-1" style="color: #EA6A1A;">
+                      <i class="fas fa-lightbulb me-1"></i> Interpretación Organizacional:
+                    </strong>
+                    <span id="dimInterpretacion" class="small text-dark"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VISTA 4: RECOMENDACIONES POR ÁREA -->
+        <section id="vista-recomendaciones" class="vista-panel d-none">
+          <div class="card border-0 shadow-sm mb-4" style="border-top: 4px solid #EA6A1A !important;">
+            <div class="card-body p-4">
+              
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 border-bottom pb-3 mb-4">
+                <div>
+                  <h4 class="fw-bold mb-1" style="color: #1B56B3;">
+                    <i class="fas fa-clipboard-check me-2" style="color: #EA6A1A;"></i>Plan de Acción y Recomendaciones por Área
+                  </h4>
+                  <p class="text-muted small mb-0">Horizonte de ejecución: <strong>90 Días (3 Fases)</strong> | 4 Frentes Operativos</p>
+                </div>
+                <div class="d-flex gap-2 text-center">
+                  <div class="px-3 py-1 rounded border bg-light">
+                    <small class="d-block text-muted" style="font-size: 0.7rem;">ACTUAL</small>
+                    <strong style="color: #EA6A1A;">55.69 pts</strong>
+                  </div>
+                  <div class="px-3 py-1 rounded border bg-light">
+                    <small class="d-block text-muted" style="font-size: 0.7rem;">BRECHA BUENO</small>
+                    <strong class="text-dark">+4.31 pts</strong>
+                  </div>
+                  <div class="px-3 py-1 rounded text-white" style="background-color: #1B56B3;">
+                    <small class="d-block opacity-75" style="font-size: 0.7rem;">META 90 DÍAS</small>
+                    <strong>≥ 65.00 pts</strong>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Selector de Área Funcional / Hoja de Ruta -->
+              <div class="d-flex flex-wrap gap-2 mb-4" id="filtrosAreaRec">
+                <button type="button" class="btn btn-sm text-white fw-semibold btn-area-rec active" style="background-color: #1B56B3;" data-area="direccion">
+                  <i class="fas fa-landmark me-1"></i> Dirección General
+                </button>
+                <button type="button" class="btn btn-sm btn-outline-secondary fw-semibold btn-area-rec" data-area="rh">
+                  <i class="fas fa-users-cog me-1"></i> Recursos Humanos
+                </button>
+                <button type="button" class="btn btn-sm btn-outline-secondary fw-semibold btn-area-rec" data-area="ingenieria">
+                  <i class="fas fa-cogs me-1"></i> Ingeniería y Operaciones
+                </button>
+                <button type="button" class="btn btn-sm btn-outline-secondary fw-semibold btn-area-rec" data-area="administracion">
+                  <i class="fas fa-file-invoice-dollar me-1"></i> Administración y Compras
+                </button>
+                <button type="button" class="btn btn-sm btn-outline-secondary fw-semibold btn-area-rec" data-area="ruta">
+                  <i class="fas fa-road me-1"></i> Hoja de Ruta (90 Días)
+                </button>
+              </div>
+
+              <!-- Contenedor Dinámico del Área Seleccionada -->
+              <div id="detalleAreaRecomendacion"></div>
+
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+</body>
+</html>
